@@ -63,6 +63,7 @@
 - [JMAVSim](https://github.com/PX4/jMAVSim) – Java-based simulator used by PX4.
 - [Unity ML-Agents](https://github.com/Unity-Technologies/ml-agents) – Unity-based reinforcement learning and simulation.
 - [Unreal Engine](https://www.unrealengine.com/) – Realistic environments for drone simulation and synthetic data generation.
+- [Kestrel Autonomy](https://github.com/Darthh/kestrel-autonomy) – Open-source simulator for GPS-denied UAV navigation and mission autonomy with GNSS outages, jamming and sensor faults.
 
 ## Datasets
 
