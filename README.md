@@ -35,6 +35,7 @@
 - [UAV Toolbox (MATLAB)](https://www.mathworks.com/products/uav.html) – Tools for modeling, simulation, and control design.
 - [RotorS Simulator](https://github.com/ethz-asl/rotors_simulator) – UAV control and planning simulator for ROS.
 - [ETHZ MPC Controllers](https://github.com/ethz-asl/mav_control_rw) – Model predictive control for quadrotors.
+- [FlightLang](https://github.com/flightlang/flightlang) – Domain-specific language for UAV mission definitions, state machines, and autonomy workflows.
 
 ## SLAM & State Estimation
 
@@ -71,6 +72,8 @@
 - [DronesDataset](https://github.com/Ahmedsalman88/DronesDataset) – Object detection dataset captured by drones.
 - [UAVDT](https://github.com/VisDrone/UAVDT) – UAV detection and tracking dataset for urban environments.
 - [UAV-Human](https://github.com/SUTDCV/UAV-Human) – Large-scale human behavior dataset from UAV footage.
+- [Meala](https://github.com/mealadev/meala) – Cross-stack UAV flight telemetry normalizer and indexing layer for dataset preparation and analysis.
+- [meala-jupyter](https://github.com/mealadev/meala-jupyter) – Notebook workflows for inspecting flight telemetry, diagnostics, and ML feature pipelines.
 
 ## Learning Resources
 
@@ -88,6 +91,8 @@
 - [Awesome Reinforcement Learning](https://github.com/awelist/awesome-reinforcement-learning)
 - [Awesome AI Agents](https://github.com/awelist/awesome-ai-agents)
 - [Awesome AI Research Tools](https://github.com/awelist/awesome-ai-research-tools)
+- [Awesome Flight Log Analysis](https://github.com/awelist/awesome-flight-log-analysis) – Flight telemetry ingestion and post-flight analysis tools.
+- [Awesome UAV Autonomy](https://github.com/awelist/awesome-uav-autonomy) – Autonomy stacks, path planning, and safety systems.
 
 ## Contribute
 
