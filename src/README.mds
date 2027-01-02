@@ -59,6 +59,7 @@ toc = auto
     | - [UAV-Human](https://github.com/SUTDCV/UAV-Human) – Large-scale human behavior dataset from UAV footage.
     | - [Meala](https://github.com/mealadev/meala) – Cross-stack UAV flight telemetry normalizer and indexing layer for dataset preparation and analysis.
     | - [meala-jupyter](https://github.com/mealadev/meala-jupyter) – Notebook workflows for inspecting flight telemetry, diagnostics, and ML feature pipelines.
+    | - [NomyParts open data](https://www.nomyparts.com/data/) – Open CC BY 4.0 dataset of drone and eVTOL components with sourced SI-unit specifications, CSV/JSON downloads, and a read-only MCP server.
   }
 
   section "Learning Resources" {
